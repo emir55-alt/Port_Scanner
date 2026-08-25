@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PortScanner.Cli", "PortScanner.Cli\PortScanner.Cli.csproj", "{C3189B5B-A3D9-4FD8-8B07-8C196731A331}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PortScanner.Core", "Core\PortScanner.Core.csproj", "{1098D79A-4D94-411B-859E-917C68376716}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PortScanner.Application", "Application\PortScanner.Application.csproj", "{304D3A4D-8C14-4621-9A24-288B14E2BF59}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PortScanner.Infrastructure", "Infrastructure\PortScanner.Infrastructure.csproj", "{B7B362B5-8DA7-40AD-BEC8-6E820193BA56}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{FDD38C83-5F2B-44A8-AD67-5B3654910798}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{D9348D5C-A9A0-47F2-87B8-B0AE2ACB17CA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PortScanner.Core.Tests", "PortScanner.Core.Tests\PortScanner.Core.Tests.csproj", "{0E4D423A-7642-496F-BBEC-95DD91897F57}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PortScanner.Appliaction.Tests", "PortScanner.Appliaction.Tests\PortScanner.Appliaction.Tests.csproj", "{C3026119-FDFF-4505-A8CB-FECA1D6FA896}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C3189B5B-A3D9-4FD8-8B07-8C196731A331}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3189B5B-A3D9-4FD8-8B07-8C196731A331}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3189B5B-A3D9-4FD8-8B07-8C196731A331}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3189B5B-A3D9-4FD8-8B07-8C196731A331}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1098D79A-4D94-411B-859E-917C68376716}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1098D79A-4D94-411B-859E-917C68376716}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1098D79A-4D94-411B-859E-917C68376716}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1098D79A-4D94-411B-859E-917C68376716}.Release|Any CPU.Build.0 = Release|Any CPU
+		{304D3A4D-8C14-4621-9A24-288B14E2BF59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{304D3A4D-8C14-4621-9A24-288B14E2BF59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{304D3A4D-8C14-4621-9A24-288B14E2BF59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{304D3A4D-8C14-4621-9A24-288B14E2BF59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7B362B5-8DA7-40AD-BEC8-6E820193BA56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7B362B5-8DA7-40AD-BEC8-6E820193BA56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7B362B5-8DA7-40AD-BEC8-6E820193BA56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7B362B5-8DA7-40AD-BEC8-6E820193BA56}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E4D423A-7642-496F-BBEC-95DD91897F57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E4D423A-7642-496F-BBEC-95DD91897F57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E4D423A-7642-496F-BBEC-95DD91897F57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E4D423A-7642-496F-BBEC-95DD91897F57}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3026119-FDFF-4505-A8CB-FECA1D6FA896}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3026119-FDFF-4505-A8CB-FECA1D6FA896}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3026119-FDFF-4505-A8CB-FECA1D6FA896}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3026119-FDFF-4505-A8CB-FECA1D6FA896}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{304D3A4D-8C14-4621-9A24-288B14E2BF59} = {D9348D5C-A9A0-47F2-87B8-B0AE2ACB17CA}
+		{1098D79A-4D94-411B-859E-917C68376716} = {D9348D5C-A9A0-47F2-87B8-B0AE2ACB17CA}
+		{B7B362B5-8DA7-40AD-BEC8-6E820193BA56} = {D9348D5C-A9A0-47F2-87B8-B0AE2ACB17CA}
+		{C3189B5B-A3D9-4FD8-8B07-8C196731A331} = {D9348D5C-A9A0-47F2-87B8-B0AE2ACB17CA}
+		{0E4D423A-7642-496F-BBEC-95DD91897F57} = {FDD38C83-5F2B-44A8-AD67-5B3654910798}
+		{C3026119-FDFF-4505-A8CB-FECA1D6FA896} = {FDD38C83-5F2B-44A8-AD67-5B3654910798}
+	EndGlobalSection
+EndGlobal
